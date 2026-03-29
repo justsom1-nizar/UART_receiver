@@ -1,0 +1,89 @@
+m255
+K4
+z2
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 dC:/everything/FPGA_projects/UART_receiver/tcl
+Eticks_generator
+Z1 w1774486257
+Z2 DPx4 ieee 11 numeric_std 0 22 :ASDNFgHXf_ih3J@9F3Ze1
+Z3 DPx3 std 6 textio 0 22 zE1`LPoLg^DX3Oz^4Fj1K3
+Z4 DPx4 ieee 14 std_logic_1164 0 22 eNV`TJ_GofJTzYa?f<@Oe1
+R0
+Z5 8../src/ticks_generator.vhd
+Z6 F../src/ticks_generator.vhd
+l0
+L5
+VF?d]gn:i?[kDDgCSU@5@51
+!s100 Sz;HHk_VWLdYR;AnSOb871
+Z7 OV;C;10.5c;63
+32
+Z8 !s110 1774486262
+!i10b 1
+Z9 !s108 1774486262.000000
+Z10 !s90 -reportprogress|300|../src/ticks_generator.vhd|
+Z11 !s107 ../src/ticks_generator.vhd|
+!i113 1
+Z12 tExplicit 1 CvgOpt 0
+Artl
+R2
+R3
+R4
+Z13 DEx4 work 15 ticks_generator 0 22 F?d]gn:i?[kDDgCSU@5@51
+l17
+L15
+VD7CbWj4gTT]YdHh:ecJ>z3
+!s100 [7ld0bAIPINj]U^`H63Tf0
+R7
+32
+R8
+!i10b 1
+R9
+R10
+R11
+!i113 1
+R12
+Eticks_generator_tb
+Z14 w1774484899
+R2
+R3
+R4
+R0
+Z15 8../sim/ticks_generator_tb.vhd
+Z16 F../sim/ticks_generator_tb.vhd
+l0
+L5
+V1^jH;IABHeX8S9TQ:C9^@1
+!s100 Z`4CB7DUeWcnnZVJ>B8Ri3
+R7
+32
+R8
+!i10b 1
+R9
+Z17 !s90 -reportprogress|300|../sim/ticks_generator_tb.vhd|
+Z18 !s107 ../sim/ticks_generator_tb.vhd|
+!i113 1
+R12
+Atb
+R13
+R2
+R3
+R4
+DEx4 work 18 ticks_generator_tb 0 22 1^jH;IABHeX8S9TQ:C9^@1
+l18
+L8
+V=IRCcVMQWPh9a4aGIMZaN2
+!s100 7elO@Q54S?0iV<jzTBJTK3
+R7
+32
+R8
+!i10b 1
+R9
+R17
+R18
+!i113 1
+R12
