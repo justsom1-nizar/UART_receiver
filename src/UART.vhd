@@ -84,7 +84,7 @@ begin
                 O_tx <= '0';
                 tx_state <= 2;
             elsif tx_state > 1 and tx_state < 10 then
-                O_tx <= I_txData(7 - (tx_state - 2));
+                O_tx <= I_txData(tx_state - 2);
                 tx_state <= tx_state + 1;
             elsif tx_state = 10 then
                 O_tx <= '1';
